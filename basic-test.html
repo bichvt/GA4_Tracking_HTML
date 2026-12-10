@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Test 3 and 4</title>
+
+<!-- Google Tag Manager script: GTM-M882RMPT-->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M882RMPT"></script>
+<script>
+window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());
+</script>
+
+<!-- Google Tag Manager script: GTM-TKZLFBZD-->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TKZLFBZD"></script>
+<script>
+window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());
+</script>
+<script>
+dataLayer.push({ event: 'inline_push_test', test_value: 'ABC123' });
+</script>
+</head>
+<body>
+<h1>Test items 3 and 4</h1>
+<button onclick="pushTestEvent()">Push test_event</button>
+<script>
+var testCount = 0;
+function pushTestEvent() {
+  testCount++;
+  dataLayer.push({ event: 'test_event', test_id: 'T' + testCount });
+}
+</script>
+</body>
+  <img src="product1.jpg" alt="Product 1 Image">
+</html>
